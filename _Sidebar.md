@@ -1,9 +1,14 @@
 - How to use rpbuild?
   - Configuration
+  - Git integration
+  - Working in team
 - Resource packs
   - Structure
 - Plugins
-  - Simple plugins
-  - Multithreading
+  - Bundled plugins
+  - Plugin repositories
+  - Writing plugins
+     - Simple plugins
+     - Multithreading
 - Troubleshooting
   - Why is my resource pack not sent by server?
