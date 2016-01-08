@@ -4,9 +4,9 @@ We ship some basic essetial plugins with rpbuild itself.
 
 Currently these plugins are bundled by default.
 
-* rpbuild-packmcmeta-plugin
-* rpbuild-jsonminify-plugin
-* rpbuild-downscale-plugin
+* [rpbuild-packmcmeta-plugin](https://github.com/dobrakmato/rpbuild/wiki/Bundled-plugins#rpbuild-packmcmeta-plugin)
+* [rpbuild-jsonminify-plugin](https://github.com/dobrakmato/rpbuild/wiki/Bundled-plugins#rpbuild-jsonminify-plugin)
+* [rpbuild-downscale-plugin](https://github.com/dobrakmato/rpbuild/wiki/Bundled-plugins#rpbuild-downscale-plugin)
 
 ### rpbuild-packmcmeta-plugin
 
