@@ -7,7 +7,7 @@
   - Structure
 - Plugins
   - [Bundled plugins](https://github.com/dobrakmato/rpbuild/wiki/Bundled-plugins)
-  - Plugin repositories
+  - [Plugin repositories](https://github.com/dobrakmato/rpbuild/wiki/Plugin-repositories)
   - Writing plugins
      - Simple plugins
      - Multithreading
