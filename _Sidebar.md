@@ -1,5 +1,5 @@
 - How to use rpbuild?
-  - Download and installation
+  - [Download](https://github.com/dobrakmato/rpbuild/wiki/Download)
   - [Rpbuild 2 as CLI](https://github.com/dobrakmato/rpbuild/wiki/Rpbuild-2-as-CLI)
   - [Configuration](https://github.com/dobrakmato/rpbuild/wiki/Configuration)
   - [Git integration](https://github.com/dobrakmato/rpbuild/wiki/Git-integration)
