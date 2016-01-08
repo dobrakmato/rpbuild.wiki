@@ -1,4 +1,3 @@
-# Configuration
 
 Here you can read about configuration files of rpbuild. But **be sure to check out [example config](https://github.com/dobrakmato/rpbuild/wiki/Configuration#example-build-configuration)** after you finish reading, it may really help you to better understand, how rpbuild configs work!
 
