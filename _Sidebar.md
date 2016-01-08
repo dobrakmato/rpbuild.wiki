@@ -15,4 +15,4 @@
      - Simple plugins
      - Multithreading
 - Troubleshooting
-  - Why is my resource pack not sent by server?
+  - [Why is my resource pack not sent by server?](https://github.com/dobrakmato/rpbuild/wiki/Why-is-my-resource-pack-not-sent-by-server%3F)
