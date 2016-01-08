@@ -1,7 +1,7 @@
 - How to use rpbuild?
   - Download and intstalation
   - [Configuration](https://github.com/dobrakmato/rpbuild/wiki/Configuration)
-  - Git integration
+  - [Git integration](https://github.com/dobrakmato/rpbuild/wiki/Git-integration)
   - Working in team
 - Resource packs
   - Structure
