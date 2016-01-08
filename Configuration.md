@@ -361,3 +361,7 @@ project {
   }
 }
 ```
+
+------
+
+Proceed with learing [how to configure bundled plugins](https://github.com/dobrakmato/rpbuild/wiki/Bundled-plugins) or reading about [plugin respositories](https://github.com/dobrakmato/rpbuild/wiki/Plugin-repositories).
