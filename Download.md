@@ -20,6 +20,7 @@ You can run `rpbuild help`, to see all actions. Actions are run either by typing
 > INFO  (h)elp - Shows help message.   
 
 You can also run any rpbuild command with switches `--verbose`, ...
+
 ---------
 
 Proceed to [configuring your build](https://github.com/dobrakmato/rpbuild/wiki/Configuration) or [installing Rpbuild as CLI](https://github.com/dobrakmato/rpbuild/wiki/Rpbuild-2-as-CLI).
