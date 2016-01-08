@@ -1,1 +1,1 @@
-If you have any improvements feel free to post change to wiki. 
+Thank you for using rpbuild 2!
