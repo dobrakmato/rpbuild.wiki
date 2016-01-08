@@ -6,7 +6,7 @@
 - Resource packs
   - Structure
 - Plugins
-  - Bundled plugins
+  - [Bundled plugins](https://github.com/dobrakmato/rpbuild/wiki/Bundled-plugins)
   - Plugin repositories
   - Writing plugins
      - Simple plugins
