@@ -5,7 +5,14 @@
 1. Download the following JAR: http://ci.matejkormuth.eu/job/rpbuild2/lastStableBuild/eu.matejkormuth$rpbuild/artifact/eu.matejkormuth/rpbuild/2.0/rpbuild-2.0-jar-with-dependencies.jar
 2. You are done!
 
-## What does the rpbuild supports?
+## Run the rpbuild
+
+You will need to have Java 8 installed on your machine. You can run any rpbuild command by executing
+```
+java -jar rpbuild-2.0-jar-with-dependencies.jar <command> [arguments]
+```
+
+## What commands rpbuild supports?
 
 The rpbuild CLI is currently limited to some actions. 
 
