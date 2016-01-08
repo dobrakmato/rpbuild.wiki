@@ -1,3 +1,5 @@
+![logo](http://i.imgur.com/GjCIVJm.png)
+
 **Contents:**
 - How to use rpbuild?
   - [Download](https://github.com/dobrakmato/rpbuild/wiki/Download)
