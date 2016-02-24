@@ -1,0 +1,1 @@
+Thats probably because you applied some compression plugin on your colormaps.
